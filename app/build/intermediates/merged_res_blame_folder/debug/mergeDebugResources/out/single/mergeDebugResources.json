@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.alok.music.app-debug-56:/xml_backup_rules.xml.flat",
+        "source": "com.alok.music.app-main-58:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.alok.music.app-debug-56:/xml_data_extraction_rules.xml.flat",
+        "source": "com.alok.music.app-main-58:/xml/data_extraction_rules.xml"
+    }
+]

@@ -1,0 +1,59 @@
+com.alok.music.app-foundation-release-0 C:\Users\Alokk\.gradle\caches\transforms-4\00d05be74b7d0cbddba157bfbc80341f\transformed\foundation-release\res
+com.alok.music.app-lifecycle-viewmodel-ktx-2.8.4-1 C:\Users\Alokk\.gradle\caches\transforms-4\02068ce5c03c640f88576674967c1a77\transformed\lifecycle-viewmodel-ktx-2.8.4\res
+com.alok.music.app-ui-unit-release-2 C:\Users\Alokk\.gradle\caches\transforms-4\04bc32b27d6fb359339d28e98e3f0825\transformed\ui-unit-release\res
+com.alok.music.app-lifecycle-livedata-core-2.8.4-3 C:\Users\Alokk\.gradle\caches\transforms-4\05c92ec0b74bf166d622ea4c6638fb43\transformed\lifecycle-livedata-core-2.8.4\res
+com.alok.music.app-material-icons-extended-release-4 C:\Users\Alokk\.gradle\caches\transforms-4\0f4f28ef0fefd1764c940c7c63d57c8e\transformed\material-icons-extended-release\res
+com.alok.music.app-navigation-compose-2.8.0-5 C:\Users\Alokk\.gradle\caches\transforms-4\1386edf55507df1039be9f0d3f517f6b\transformed\navigation-compose-2.8.0\res
+com.alok.music.app-lifecycle-viewmodel-compose-release-6 C:\Users\Alokk\.gradle\caches\transforms-4\1f4ef319ae73af5e118179064dde8166\transformed\lifecycle-viewmodel-compose-release\res
+com.alok.music.app-lifecycle-runtime-compose-release-7 C:\Users\Alokk\.gradle\caches\transforms-4\1fe6a3ea8aba1effc2bfb6a3379f02d8\transformed\lifecycle-runtime-compose-release\res
+com.alok.music.app-core-ktx-1.13.1-8 C:\Users\Alokk\.gradle\caches\transforms-4\1fef7e1f8297bf70da9f4476db711c51\transformed\core-ktx-1.13.1\res
+com.alok.music.app-runtime-release-9 C:\Users\Alokk\.gradle\caches\transforms-4\212783d8e700f089aff3bdfcc94df13e\transformed\runtime-release\res
+com.alok.music.app-runtime-saveable-release-10 C:\Users\Alokk\.gradle\caches\transforms-4\243479798e7a24fa47ff61eae2b5bd22\transformed\runtime-saveable-release\res
+com.alok.music.app-navigation-common-2.8.0-11 C:\Users\Alokk\.gradle\caches\transforms-4\2cf52568eaa7ba14d0a131f565600612\transformed\navigation-common-2.8.0\res
+com.alok.music.app-ui-geometry-release-12 C:\Users\Alokk\.gradle\caches\transforms-4\2d2eea11ecf33d7b45b4afd4324ddb4d\transformed\ui-geometry-release\res
+com.alok.music.app-media3-exoplayer-1.4.1-13 C:\Users\Alokk\.gradle\caches\transforms-4\2e93913bbb2a6baff2fa145ff397526b\transformed\media3-exoplayer-1.4.1\res
+com.alok.music.app-activity-compose-1.9.1-14 C:\Users\Alokk\.gradle\caches\transforms-4\39dd0cc3fd116d2233a2ac5c9e85ab7f\transformed\activity-compose-1.9.1\res
+com.alok.music.app-lifecycle-process-2.8.4-15 C:\Users\Alokk\.gradle\caches\transforms-4\4149fad815b9986237f6427f615a96b0\transformed\lifecycle-process-2.8.4\res
+com.alok.music.app-lifecycle-viewmodel-release-16 C:\Users\Alokk\.gradle\caches\transforms-4\4e2367c31ffb153d48859e60545ec9b3\transformed\lifecycle-viewmodel-release\res
+com.alok.music.app-coil-base-2.7.0-17 C:\Users\Alokk\.gradle\caches\transforms-4\525c31ed8f2e046ebbeab28da10ac414\transformed\coil-base-2.7.0\res
+com.alok.music.app-savedstate-ktx-1.2.1-18 C:\Users\Alokk\.gradle\caches\transforms-4\5310256a1833a9b2e7aa2c3f4b060314\transformed\savedstate-ktx-1.2.1\res
+com.alok.music.app-material-ripple-release-19 C:\Users\Alokk\.gradle\caches\transforms-4\5ab2feae1a8c061219b6f65292766ab5\transformed\material-ripple-release\res
+com.alok.music.app-core-1.13.1-20 C:\Users\Alokk\.gradle\caches\transforms-4\5c28e88d1bbbe32162befbe3cc99830c\transformed\core-1.13.1\res
+com.alok.music.app-navigation-runtime-2.8.0-21 C:\Users\Alokk\.gradle\caches\transforms-4\616c845e487971fb1dfdb45acb259c80\transformed\navigation-runtime-2.8.0\res
+com.alok.music.app-profileinstaller-1.3.1-22 C:\Users\Alokk\.gradle\caches\transforms-4\6178d35458e4cd8596335e9fa153397d\transformed\profileinstaller-1.3.1\res
+com.alok.music.app-material-icons-core-release-23 C:\Users\Alokk\.gradle\caches\transforms-4\6339386891b5ca3534e06b76488e1882\transformed\material-icons-core-release\res
+com.alok.music.app-ui-util-release-24 C:\Users\Alokk\.gradle\caches\transforms-4\6838b2eb4f32085e63327b3515cad91a\transformed\ui-util-release\res
+com.alok.music.app-customview-poolingcontainer-1.0.0-25 C:\Users\Alokk\.gradle\caches\transforms-4\6c5e9abb8e082a41669b8b3df9b8e803\transformed\customview-poolingcontainer-1.0.0\res
+com.alok.music.app-ui-tooling-preview-release-26 C:\Users\Alokk\.gradle\caches\transforms-4\72ff99597caae367372575a010d251b2\transformed\ui-tooling-preview-release\res
+com.alok.music.app-animation-core-release-27 C:\Users\Alokk\.gradle\caches\transforms-4\74e5380e561049525965f578f8239407\transformed\animation-core-release\res
+com.alok.music.app-startup-runtime-1.1.1-28 C:\Users\Alokk\.gradle\caches\transforms-4\7cdf89167ee58aada1fa7dc9580e6fee\transformed\startup-runtime-1.1.1\res
+com.alok.music.app-ui-graphics-release-29 C:\Users\Alokk\.gradle\caches\transforms-4\82687c2f65317a0ad21571d2fbd68d23\transformed\ui-graphics-release\res
+com.alok.music.app-material3-release-30 C:\Users\Alokk\.gradle\caches\transforms-4\84d68d1e75c9f02e83f7c8ddb5d6161a\transformed\material3-release\res
+com.alok.music.app-activity-1.9.1-31 C:\Users\Alokk\.gradle\caches\transforms-4\9931bbabb72656fdb8736dac2c9e794a\transformed\activity-1.9.1\res
+com.alok.music.app-ui-release-32 C:\Users\Alokk\.gradle\caches\transforms-4\a14fac16ff5b5c47ac90f5fff27ef91b\transformed\ui-release\res
+com.alok.music.app-lifecycle-runtime-release-33 C:\Users\Alokk\.gradle\caches\transforms-4\a40f96d217f121cd9c6e4bcce64b7fdc\transformed\lifecycle-runtime-release\res
+com.alok.music.app-media-1.7.0-34 C:\Users\Alokk\.gradle\caches\transforms-4\a60e8b891dac65e9a932d9ccf97ec267\transformed\media-1.7.0\res
+com.alok.music.app-lifecycle-viewmodel-savedstate-2.8.4-35 C:\Users\Alokk\.gradle\caches\transforms-4\a6629a105c5c9d1f1fa6d779650d0a85\transformed\lifecycle-viewmodel-savedstate-2.8.4\res
+com.alok.music.app-appcompat-resources-1.6.1-36 C:\Users\Alokk\.gradle\caches\transforms-4\a9edc6078dcfbcdb9e0a83e768fac83d\transformed\appcompat-resources-1.6.1\res
+com.alok.music.app-graphics-path-1.0.1-37 C:\Users\Alokk\.gradle\caches\transforms-4\bd040ac1635826ce01b215a53cf58415\transformed\graphics-path-1.0.1\res
+com.alok.music.app-navigation-runtime-ktx-2.8.0-38 C:\Users\Alokk\.gradle\caches\transforms-4\bfd77e8fcff9bc2e08e2fe6728cd94c6\transformed\navigation-runtime-ktx-2.8.0\res
+com.alok.music.app-emoji2-1.3.0-39 C:\Users\Alokk\.gradle\caches\transforms-4\cccbb42a91734bfc7839f45a9394655f\transformed\emoji2-1.3.0\res
+com.alok.music.app-foundation-layout-release-40 C:\Users\Alokk\.gradle\caches\transforms-4\cdb4ea8e18bd275e2a2c766742b54bac\transformed\foundation-layout-release\res
+com.alok.music.app-media3-session-1.4.1-41 C:\Users\Alokk\.gradle\caches\transforms-4\d3d5cc5c778a96ec00210cef29575dd7\transformed\media3-session-1.4.1\res
+com.alok.music.app-annotation-experimental-1.4.1-42 C:\Users\Alokk\.gradle\caches\transforms-4\d6939e34927407f3fc363597e0b4492b\transformed\annotation-experimental-1.4.1\res
+com.alok.music.app-recyclerview-1.3.0-43 C:\Users\Alokk\.gradle\caches\transforms-4\e64c82bff7728ef3c11dc452df4aeb38\transformed\recyclerview-1.3.0\res
+com.alok.music.app-ui-text-release-44 C:\Users\Alokk\.gradle\caches\transforms-4\e900687ee2f53ed940ddaad4437cd898\transformed\ui-text-release\res
+com.alok.music.app-media3-ui-1.4.1-45 C:\Users\Alokk\.gradle\caches\transforms-4\e93e490369de411ebe7cfbe168c053f4\transformed\media3-ui-1.4.1\res
+com.alok.music.app-animation-release-46 C:\Users\Alokk\.gradle\caches\transforms-4\f2aa59af09159a3ec56a7fac54e34143\transformed\animation-release\res
+com.alok.music.app-activity-ktx-1.9.1-47 C:\Users\Alokk\.gradle\caches\transforms-4\f5c3e8ef6f3b56817458942d2c47b7af\transformed\activity-ktx-1.9.1\res
+com.alok.music.app-navigation-common-ktx-2.8.0-48 C:\Users\Alokk\.gradle\caches\transforms-4\fc947d4ef7a85cf392eb3583b32b0a0c\transformed\navigation-common-ktx-2.8.0\res
+com.alok.music.app-core-runtime-2.2.0-49 C:\Users\Alokk\.gradle\caches\transforms-4\fd20a97d6db875416af028192fc3099c\transformed\core-runtime-2.2.0\res
+com.alok.music.app-savedstate-1.2.1-50 C:\Users\Alokk\.gradle\caches\transforms-4\fdf514b32ae2e50a843ed7eb1ad8f491\transformed\savedstate-1.2.1\res
+com.alok.music.app-lifecycle-runtime-ktx-release-51 C:\Users\Alokk\.gradle\caches\transforms-4\fffbf74eb5b68bdce07c0a99609aacfd\transformed\lifecycle-runtime-ktx-release\res
+com.alok.music.app-pngs-52 D:\downloads\music player by ak\app\build\generated\res\pngs\debug
+com.alok.music.app-resValues-53 D:\downloads\music player by ak\app\build\generated\res\resValues\debug
+com.alok.music.app-packageDebugResources-54 D:\downloads\music player by ak\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.alok.music.app-packageDebugResources-55 D:\downloads\music player by ak\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.alok.music.app-debug-56 D:\downloads\music player by ak\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.alok.music.app-debug-57 D:\downloads\music player by ak\app\src\debug\res
+com.alok.music.app-main-58 D:\downloads\music player by ak\app\src\main\res
